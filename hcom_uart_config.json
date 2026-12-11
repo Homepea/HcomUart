@@ -1,0 +1,23 @@
+{
+  "theme": "light",
+  "baudrate": 250000,
+  "data_bits": 8,
+  "stop_bits": "1",
+  "parity": "None",
+  "flow_control": "None",
+  "encoding": "UTF-8",
+  "display_mode": "Text",
+  "timestamp": false,
+  "auto_scroll": true,
+  "send_hex": true,
+  "send_crlf": true,
+  "send_clear_after": false,
+  "timer_hex": false,
+  "timer_crlf": true,
+  "timer_interval": 1000,
+  "max_lines": 3000,
+  "packet_grouping": false,
+  "packet_timeout_ms": 70,
+  "rts": false,
+  "dtr": false
+}

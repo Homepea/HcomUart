@@ -1,0 +1,22 @@
+{
+  "常用": [
+    {
+      "name": "AT",
+      "content": "AT",
+      "hex": false,
+      "crlf": true
+    },
+    {
+      "name": "复位",
+      "content": "AT+RST",
+      "hex": false,
+      "crlf": true
+    },
+    {
+      "name": "查询版本",
+      "content": "AT+GMR",
+      "hex": false,
+      "crlf": true
+    }
+  ]
+}
